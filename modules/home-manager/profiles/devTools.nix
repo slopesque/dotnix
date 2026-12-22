@@ -5,7 +5,7 @@
   ...
 }:
 let
-  cfg = config.my.profiles.fonts;
+  cfg = config.my.profiles.devTools;
 in
 {
   options = {

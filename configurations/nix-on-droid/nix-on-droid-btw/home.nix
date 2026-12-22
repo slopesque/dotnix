@@ -14,8 +14,10 @@
   };
 
   my.profiles = {
+    ai.enable = true;
     fonts.enable = true;
     git.enable = true;
+    devTools.enable = true;
     explorer = {
       enable = true;
       withPortal = false;
